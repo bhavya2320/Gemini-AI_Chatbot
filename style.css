@@ -1,0 +1,94 @@
+
+/* General styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* CSS Position Properties */
+
+.demo-box {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 2px solid red;
+    margin: 5px;
+    text-align: center;
+    background-color: lavender;
+}
+
+/* Chatbot heading */
+
+.main-title {
+    text-align: center;
+    font-size: 28px;
+}
+
+/* Chatbox */
+
+.chatbox {
+    width: 350px;
+    height: 400px;
+    margin: 30px auto;
+    background-color: white;
+    border: 2px solid pink;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Chat title */
+
+.chat-title {
+    background-color: greenyellow;
+    padding: 15px;
+    text-align: center;
+    margin: 0;
+}
+
+/* Messages area */
+
+#messages {
+    height: 280px;
+    overflow-y: auto;
+    padding: 10px;
+    text-align: left;
+}
+
+/* User message */
+
+.user {
+    background-color: lightblue;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/* Bot message */
+
+.bot {
+    background-color: lightgreen;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/* Input field */
+
+input {
+    width: 65%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Send button */
+
+button {
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:disabled {
+    background-color: gray;
+}
